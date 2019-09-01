@@ -1,0 +1,8 @@
+{
+  "name": "RainbowRole-Classic",
+  "original_name": "rainbow-2019",
+  "type": "utility",
+  "stack": "Discord.js 11, Role Management",
+  "year": "2019",
+  "description": "Классический бот для радужной смены цветов ролей"
+}
